@@ -1,0 +1,10 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+[[mods]]
+modId="infinitevisionkeepinventory"
+version="1.0"
+displayName="Infinite Vision Keep Inventory"
+description='''
+Provides infinite night vision, keeps inventory after death, and removes the held item with F6.
+'''
